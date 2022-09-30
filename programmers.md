@@ -1,0 +1,13 @@
+|문제번호|제목|분류|PR|비고|
+|:--:|:--:|:--:|--|--|
+|[60058](https://github.com/kkj0419/code_test/blob/main/programmers/Prob_60058.java)|괄호 변환| 문자열,stack | | |
+| [62048](https://github.com/kkj0419/code_test/blob/main/programmers/Prob_62048.java)|멀쩡한 사각형|수학 | | |
+| [72413](https://github.com/kkj0419/code_test/blob/main/programmers/Prob_72413.java)|**합승 택시 요금**|최단거리 알고리즘, 플로이드-와샬 | | |
+| [76503](https://github.com/kkj0419/code_test/blob/main/programmers/Prob_76503.java) |모두 0으로 만들기| 트리, 위상 정렬| | |
+| [77485](https://github.com/kkj0419/code_test/blob/main/programmers/Prob_77485.java) |행렬 테두리 회전하기| 시뮬레이션?| | |
+| [81302](https://github.com/kkj0419/code_test/blob/main/programmers/Prob_81302.java) |거리두기 확인하기|bfs| | |
+| [92335](https://github.com/kkj0419/code_test/blob/main/programmers/Prob_92335.java) |k진수에서 소수 개수 구하기|수학| | |
+| [92341](https://github.com/kkj0419/code_test/blob/main/programmers/Prob_92341.java) |주차 요금 계산| | | |
+| [92342](https://github.com/kkj0419/code_test/blob/main/programmers/Prob_92342.java) |**양궁대회**|dfs| | |
+| [118666](https://github.com/kkj0419/code_test/blob/main/programmers/Prob_118666.java) |성격 유형 검사하기| | | |
+| [118667](https://github.com/kkj0419/code_test/blob/main/programmers/Prob_118667.java) |두 큐 합 같게 만들기|queue| | |
