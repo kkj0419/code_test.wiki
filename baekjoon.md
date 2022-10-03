@@ -6,7 +6,7 @@
 | [2660](https://github.com/kkj0419/code_test/blob/main/baekjoon/bj2660.java) |최단거리(플로이드-와샬)| | |
 | [11404](https://github.com/kkj0419/code_test/blob/main/baekjoon/bj11404.java) |최단거리(플로이드-와샬)| | |
 | [11559](https://github.com/kkj0419/code_test/blob/main/baekjoon/bj11559.java) |시뮬레이션, bfs| | |
+|[14267](https://www.acmicpc.net/problem/14267)|트리|[PR](https://github.com/kkj0419/code_test/pull/4)| | 
 | [14503](https://github.com/kkj0419/code_test/blob/main/baekjoon/bj14503.java) |시뮬레이션, dfs| | |
 | [16954](https://github.com/kkj0419/code_test/blob/main/baekjoon/bj16954.java) |시뮬레이션| | |
-
-
+| | | | |
