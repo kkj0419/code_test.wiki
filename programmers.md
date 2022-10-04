@@ -5,6 +5,7 @@
 | [72413](https://github.com/kkj0419/code_test/blob/main/programmers/Prob_72413.java)|**합승 택시 요금**|최단거리 알고리즘, 플로이드-와샬 | | |
 | [76503](https://github.com/kkj0419/code_test/blob/main/programmers/Prob_76503.java) |모두 0으로 만들기| 트리, 위상 정렬| | |
 | [77485](https://github.com/kkj0419/code_test/blob/main/programmers/Prob_77485.java) |행렬 테두리 회전하기| 시뮬레이션?| | |
+|[77486](https://school.programmers.co.kr/learn/courses/30/lessons/77486)|다단계 칫솔 판매| |[PR](https://github.com/kkj0419/code_test/pull/5)| |
 | [81302](https://github.com/kkj0419/code_test/blob/main/programmers/Prob_81302.java) |거리두기 확인하기|bfs| | |
 |[86052](https://school.programmers.co.kr/learn/courses/30/lessons/86052)|빛의 경로 사이클|시뮬레이션 |[PR](https://github.com/kkj0419/code_test/pull/3)| |
 | [92335](https://github.com/kkj0419/code_test/blob/main/programmers/Prob_92335.java) |k진수에서 소수 개수 구하기|수학| | |
