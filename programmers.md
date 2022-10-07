@@ -13,4 +13,5 @@
 | [92342](https://github.com/kkj0419/code_test/blob/main/programmers/Prob_92342.java) |**양궁대회**|dfs| | |
 | [118666](https://github.com/kkj0419/code_test/blob/main/programmers/Prob_118666.java) |성격 유형 검사하기| | | |
 | [118667](https://github.com/kkj0419/code_test/blob/main/programmers/Prob_118667.java) |두 큐 합 같게 만들기|queue| | |
+|[67258](https://school.programmers.co.kr/learn/courses/30/lessons/67258)|보석 쇼핑|투포인터(슬라이딩 윈도우)|[PR](https://github.com/kkj0419/code_test/pull/6)| |
 | | | | | | 
