@@ -1,5 +1,6 @@
 |문제 번호| 분류 |  PR  | 비고 |
 |:--:|:--:|--|--|
+|[1016](https://www.acmicpc.net/problem/1016)|수학|[PR](https://github.com/kkj0419/code_test/pull/7/files)| |
 |[1715](https://github.com/kkj0419/code_test/blob/main/baekjoon/bj1715.java)|정렬| | |
 | [2141](https://github.com/kkj0419/code_test/blob/main/baekjoon/bj2141.java) |Greedy|[PR](https://github.com/kkj0419/code_test/pull/1) | |
 | [2457](https://github.com/kkj0419/code_test/blob/main/baekjoon/bj2457.java) |정렬, Greedy|[PR](https://github.com/kkj0419/code_test/pull/2)| |
