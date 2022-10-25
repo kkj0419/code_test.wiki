@@ -1,6 +1,7 @@
 |문제번호|제목|분류|PR|비고|
 |:--:|:--:|:--:|--|--|
 |[12927](https://school.programmers.co.kr/learn/courses/30/lessons/12927)|야근 지수|greedy|[PR](https://github.com/kkj0419/code_test/pull/8)| |
+|[12987](https://school.programmers.co.kr/learn/courses/30/lessons/12987)|숫자 게임|greedy|[PR](https://github.com/kkj0419/code_test/pull/10)| |
 |[60058](https://github.com/kkj0419/code_test/blob/main/programmers/Prob_60058.java)|괄호 변환| 문자열,stack | | |
 | [62048](https://github.com/kkj0419/code_test/blob/main/programmers/Prob_62048.java)|멀쩡한 사각형|수학 | | |
 | [72413](https://github.com/kkj0419/code_test/blob/main/programmers/Prob_72413.java)|**합승 택시 요금**|최단거리 알고리즘, 플로이드-와샬 | | |
