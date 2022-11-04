@@ -5,6 +5,7 @@
 |[12987](https://school.programmers.co.kr/learn/courses/30/lessons/12987)|숫자 게임|greedy|[PR](https://github.com/kkj0419/code_test/pull/10)| |
 |[60058](https://github.com/kkj0419/code_test/blob/main/programmers/Prob_60058.java)|괄호 변환| 문자열,stack | | |
 | [62048](https://github.com/kkj0419/code_test/blob/main/programmers/Prob_62048.java)|멀쩡한 사각형|수학 | | |
+|[64064](https://school.programmers.co.kr/learn/courses/30/lessons/64064)|불량 사용자|완전 탐색, dfs|[PR](https://github.com/kkj0419/code_test/pull/14)| |
 | [72413](https://github.com/kkj0419/code_test/blob/main/programmers/Prob_72413.java)|**합승 택시 요금**|최단거리 알고리즘, 플로이드-와샬 | | |
 | [76503](https://github.com/kkj0419/code_test/blob/main/programmers/Prob_76503.java) |모두 0으로 만들기| 트리, 위상 정렬| | |
 | [77485](https://github.com/kkj0419/code_test/blob/main/programmers/Prob_77485.java) |행렬 테두리 회전하기| 시뮬레이션?| | |
