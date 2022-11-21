@@ -14,4 +14,5 @@
 |[14267](https://www.acmicpc.net/problem/14267)|트리|[PR](https://github.com/kkj0419/code_test/pull/4)| | 
 | [14503](https://github.com/kkj0419/code_test/blob/main/baekjoon/bj14503.java) |시뮬레이션, dfs| | |
 | [16954](https://github.com/kkj0419/code_test/blob/main/baekjoon/bj16954.java) |시뮬레이션| | |
+|[11952](https://www.acmicpc.net/problem/11952)|**bfs, 다익스트라**|[PR](https://github.com/kkj0419/code_test/pull/19)| |
 | | | | |
