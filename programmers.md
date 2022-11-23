@@ -1,6 +1,7 @@
 |문제번호|제목|분류|PR|비고|
 |:--:|:--:|:--:|--|--|
 |[12927](https://school.programmers.co.kr/learn/courses/30/lessons/12927)|야근 지수|greedy|[PR](https://github.com/kkj0419/code_test/pull/8)| |
+|[12938](https://school.programmers.co.kr/learn/courses/30/lessons/12938)|최고의 집합|greedy|[PR](https://github.com/kkj0419/code_test/pull/20)| |
 |[12979](https://school.programmers.co.kr/learn/courses/30/lessons/12979)|기지국 설치|greedy, 완전 탐색|[PR](https://github.com/kkj0419/code_test/pull/12)|[Math.ceil(double) 사용 시 시간초과](https://kkhi0419.notion.site/Math-ceil-double-faa30b0b92f94345a4478d8f0339e833)|
 |[12987](https://school.programmers.co.kr/learn/courses/30/lessons/12987)|숫자 게임|greedy|[PR](https://github.com/kkj0419/code_test/pull/10)| |
 |[42861](https://school.programmers.co.kr/learn/courses/30/lessons/42861)|섬 연결하기|greedy, 최소 신장 트리|[PR](https://github.com/kkj0419/code_test/pull/16)| |
