@@ -7,6 +7,7 @@
 |[1958](https://www.acmicpc.net/problem/1958) |문자열|[PR](https://github.com/kkj0419/code_test/pull/9)| |
 | [2141](https://github.com/kkj0419/code_test/blob/main/baekjoon/bj2141.java) |Greedy|[PR](https://github.com/kkj0419/code_test/pull/1) | |
 | [2457](https://github.com/kkj0419/code_test/blob/main/baekjoon/bj2457.java) |정렬, Greedy|[PR](https://github.com/kkj0419/code_test/pull/2)| |
+|[2515](https://www.acmicpc.net/problem/2515)|**DP, 이분 탐색**| [PR](https://github.com/kkj0419/code_test/pull/26)| | 
 |[2533](https://www.acmicpc.net/problem/2533)|DP, 위상 정렬|[PR](https://github.com/kkj0419/code_test/pull/21)| |
 | [2660](https://github.com/kkj0419/code_test/blob/main/baekjoon/bj2660.java) |최단거리(플로이드-와샬)| | |
 |[9997](https://github.com/kkj0419/code_test/pull/11)|_**비트마스킹, 백트래킹**_|[PR](https://github.com/kkj0419/code_test/pull/11)| |
