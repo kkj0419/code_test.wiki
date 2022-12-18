@@ -1,5 +1,6 @@
 |문제번호|제목|분류|PR|비고|
 |:--:|:--:|:--:|--|--|
+|[1843](https://school.programmers.co.kr/learn/courses/30/lessons/1843)|_**사칙연산**_|DP|[PR](https://github.com/kkj0419/code_test/pull/27)| |
 |[12927](https://school.programmers.co.kr/learn/courses/30/lessons/12927)|야근 지수|greedy|[PR](https://github.com/kkj0419/code_test/pull/8)| |
 |[12938](https://school.programmers.co.kr/learn/courses/30/lessons/12938)|최고의 집합|greedy|[PR](https://github.com/kkj0419/code_test/pull/20)| |
 |[12971](https://school.programmers.co.kr/learn/courses/30/lessons/12971)|**스티커 모으기(2)**|DP|[PR](https://github.com/kkj0419/code_test/pull/22)| |
