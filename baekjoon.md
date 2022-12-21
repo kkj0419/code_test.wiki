@@ -17,5 +17,6 @@
 |[13975](https://www.acmicpc.net/problem/13975)|greedy, priority queue|[PR](https://github.com/kkj0419/code_test/pull/17)| |
 |[14267](https://www.acmicpc.net/problem/14267)|트리|[PR](https://github.com/kkj0419/code_test/pull/4)| | 
 | [14503](https://github.com/kkj0419/code_test/blob/main/baekjoon/bj14503.java) |시뮬레이션, dfs| | |
+|[16235](https://www.acmicpc.net/problem/16235)|시뮬레이션|[PR](https://github.com/kkj0419/code_test/pull/28)|**HashMap 처리 의문사항**| 
 | [16954](https://github.com/kkj0419/code_test/blob/main/baekjoon/bj16954.java) |시뮬레이션| | |
 | | | | |
