@@ -9,6 +9,7 @@
 |[42861](https://school.programmers.co.kr/learn/courses/30/lessons/42861)|섬 연결하기|greedy, 최소 신장 트리|[PR](https://github.com/kkj0419/code_test/pull/16)| |
 |[42897](https://school.programmers.co.kr/learn/courses/30/lessons/42897)|도둑질|dp|[PR](https://github.com/kkj0419/code_test/pull/25)| |
 |[43163](https://school.programmers.co.kr/learn/courses/30/lessons/43163)|단어 변환|bfs, 최단 거리 알고리즘 |[PR](https://github.com/kkj0419/code_test/pull/18)| |
+|[43238](https://school.programmers.co.kr/learn/courses/30/lessons/43238)|입국 심사|**이분 탐색**|[PR](https://github.com/kkj0419/code_test/pull/30)| |
 |[60058](https://school.programmers.co.kr/learn/courses/30/lessons/60058)|괄호 변환| 문자열,stack | | |
 | [62048](https://github.com/kkj0419/code_test/blob/main/programmers/Prob_62048.java)|멀쩡한 사각형|수학 | | |
 |[64062](https://school.programmers.co.kr/learn/courses/30/lessons/64062)|**징검다리 건너기**|priority queue, 이분 탐색, 슬라이딩 윈도우|[PR](https://github.com/kkj0419/code_test/pull/15)|이분 탐색으로 풀이하는 게 이상적|
@@ -25,4 +26,5 @@
 | [118666](https://school.programmers.co.kr/learn/courses/30/lessons/118666.java) |성격 유형 검사하기| | | |
 | [118667](https://school.programmers.co.kr/learn/courses/30/lessons/118667.java) |두 큐 합 같게 만들기|queue| | |
 |[67258](https://school.programmers.co.kr/learn/courses/30/lessons/67258)|보석 쇼핑|투포인터(슬라이딩 윈도우)|[PR](https://github.com/kkj0419/code_test/pull/6)| |
+
 | | | | | | 
