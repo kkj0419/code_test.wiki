@@ -5,6 +5,7 @@
 |[1715](https://github.com/kkj0419/code_test/blob/main/baekjoon/bj1715.java)|정렬| | |
 |[1941](https://www.acmicpc.net/problem/1941)|bfs, 조합, 완전 탐색 |[PR](https://github.com/kkj0419/code_test/pull/13)| |
 |[1958](https://www.acmicpc.net/problem/1958) |문자열|[PR](https://github.com/kkj0419/code_test/pull/9)| |
+|[2110](https://www.acmicpc.net/problem/2110)|**이분 탐색**|[PR](https://github.com/kkj0419/code_test/pull/31)| |
 | [2141](https://github.com/kkj0419/code_test/blob/main/baekjoon/bj2141.java) |Greedy|[PR](https://github.com/kkj0419/code_test/pull/1) | |
 | [2457](https://github.com/kkj0419/code_test/blob/main/baekjoon/bj2457.java) |정렬, Greedy|[PR](https://github.com/kkj0419/code_test/pull/2)| |
 |[2515](https://www.acmicpc.net/problem/2515)|**DP, 이분 탐색**| [PR](https://github.com/kkj0419/code_test/pull/26)| | 
