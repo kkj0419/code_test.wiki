@@ -9,6 +9,7 @@
 |[42861](https://school.programmers.co.kr/learn/courses/30/lessons/42861)|섬 연결하기|greedy, 최소 신장 트리|[PR](https://github.com/kkj0419/code_test/pull/16)| |
 |[42897](https://school.programmers.co.kr/learn/courses/30/lessons/42897)|도둑질|dp|[PR](https://github.com/kkj0419/code_test/pull/25)| |
 |[43163](https://school.programmers.co.kr/learn/courses/30/lessons/43163)|단어 변환|bfs, 최단 거리 알고리즘 |[PR](https://github.com/kkj0419/code_test/pull/18)| |
+|[43236](https://school.programmers.co.kr/learn/courses/30/lessons/43236)|징검다리|**이분 탐색**|[PR](https://github.com/kkj0419/code_test/pull/33)|[문제 풀이](https://kikikiwiii10.tistory.com/134)|
 |[43238](https://school.programmers.co.kr/learn/courses/30/lessons/43238)|입국 심사|**이분 탐색**|[PR](https://github.com/kkj0419/code_test/pull/30)| |
 |[60058](https://school.programmers.co.kr/learn/courses/30/lessons/60058)|괄호 변환| 문자열,stack | | |
 | [62048](https://github.com/kkj0419/code_test/blob/main/programmers/Prob_62048.java)|멀쩡한 사각형|수학 | | |
