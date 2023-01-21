@@ -17,6 +17,7 @@
 | [11404](https://github.com/kkj0419/code_test/blob/main/baekjoon/bj11404.java) |최단거리(플로이드-와샬)| | |
 | [11559](https://github.com/kkj0419/code_test/blob/main/baekjoon/bj11559.java) |시뮬레이션, bfs| | |
 |[11952](https://www.acmicpc.net/problem/11952)|**bfs, 다익스트라**|[PR](https://github.com/kkj0419/code_test/pull/19)| |
+|[12015](https://www.acmicpc.net/problem/12015)|이분 탐색, LIS 알고리즘|[PR](https://github.com/kkj0419/code_test/pull/34)| |
 |[13975](https://www.acmicpc.net/problem/13975)|greedy, priority queue|[PR](https://github.com/kkj0419/code_test/pull/17)| |
 |[14267](https://www.acmicpc.net/problem/14267)|트리|[PR](https://github.com/kkj0419/code_test/pull/4)| | 
 | [14503](https://github.com/kkj0419/code_test/blob/main/baekjoon/bj14503.java) |시뮬레이션, dfs| | |
