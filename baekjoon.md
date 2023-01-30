@@ -7,6 +7,7 @@
 |[1958](https://www.acmicpc.net/problem/1958) |문자열|[PR](https://github.com/kkj0419/code_test/pull/9)| |
 |[2110](https://www.acmicpc.net/problem/2110)|**이분 탐색**|[PR](https://github.com/kkj0419/code_test/pull/31)| |
 | [2141](https://github.com/kkj0419/code_test/blob/main/baekjoon/bj2141.java) |Greedy|[PR](https://github.com/kkj0419/code_test/pull/1) | |
+|[2225](https://www.acmicpc.net/problem/2225)|DP, 점화식, 수학|[PR](https://github.com/kkj0419/code_test/pull/37)|[문제풀이](https://kikikiwiii10.tistory.com/135)|
 | [2457](https://github.com/kkj0419/code_test/blob/main/baekjoon/bj2457.java) |정렬, Greedy|[PR](https://github.com/kkj0419/code_test/pull/2)| |
 |[2515](https://www.acmicpc.net/problem/2515)|**DP, 이분 탐색**| [PR](https://github.com/kkj0419/code_test/pull/26)| | 
 |[2533](https://www.acmicpc.net/problem/2533)|DP, 위상 정렬|[PR](https://github.com/kkj0419/code_test/pull/21)| |
