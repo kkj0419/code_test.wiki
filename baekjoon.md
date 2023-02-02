@@ -3,6 +3,7 @@
 |[1016](https://www.acmicpc.net/problem/1016)|수학|[PR](https://github.com/kkj0419/code_test/pull/7)| |
 |[1240](https://www.acmicpc.net/problem/1240)|bfs, 트리|[PR](https://github.com/kkj0419/code_test/pull/23)| | 
 |[1715](https://github.com/kkj0419/code_test/blob/main/baekjoon/bj1715.java)|정렬| | |
+|[1759](https://www.acmicpc.net/problem/1759)|조합, 완전 탐색|[PR](https://github.com/kkj0419/code_test/pull/38)| |
 |[1941](https://www.acmicpc.net/problem/1941)|bfs, 조합, 완전 탐색 |[PR](https://github.com/kkj0419/code_test/pull/13)| |
 |[1958](https://www.acmicpc.net/problem/1958) |문자열|[PR](https://github.com/kkj0419/code_test/pull/9)| |
 |[2110](https://www.acmicpc.net/problem/2110)|**이분 탐색**|[PR](https://github.com/kkj0419/code_test/pull/31)| |
