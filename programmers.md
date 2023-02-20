@@ -17,6 +17,7 @@
 | [62048](https://github.com/kkj0419/code_test/blob/main/programmers/Prob_62048.java)|멀쩡한 사각형|수학 | | |
 |[64062](https://school.programmers.co.kr/learn/courses/30/lessons/64062)|**징검다리 건너기**|priority queue, 이분 탐색, 슬라이딩 윈도우|[PR](https://github.com/kkj0419/code_test/pull/15)|이분 탐색으로 풀이하는 게 이상적|
 |[64064](https://school.programmers.co.kr/learn/courses/30/lessons/64064)|불량 사용자|완전 탐색, dfs|[PR](https://github.com/kkj0419/code_test/pull/14)| |
+|[67258](https://school.programmers.co.kr/learn/courses/30/lessons/67258)|보석 쇼핑|투포인터(슬라이딩 윈도우)|[PR](https://github.com/kkj0419/code_test/pull/6)| |
 |[67259](https://school.programmers.co.kr/learn/courses/30/lessons/67259)|경주로 건설|최단 거리, bfs|[PR](https://github.com/kkj0419/code_test/pull/40)|[문제 풀이](https://kikikiwiii10.tistory.com/136)|
 | [72413](https://school.programmers.co.kr/learn/courses/30/lessons/72413)|**합승 택시 요금**|최단거리 알고리즘, 플로이드-와샬 | | |
 | [76503](https://school.programmers.co.kr/learn/courses/30/lessons/76503) |모두 0으로 만들기| 트리, 위상 정렬| | |
@@ -29,6 +30,7 @@
 | [92342](https://school.programmers.co.kr/learn/courses/30/lessons/92342.java) |**양궁대회**|dfs| | |
 | [118666](https://school.programmers.co.kr/learn/courses/30/lessons/118666.java) |성격 유형 검사하기| | | |
 | [118667](https://school.programmers.co.kr/learn/courses/30/lessons/118667.java) |두 큐 합 같게 만들기|queue| | |
-|[67258](https://school.programmers.co.kr/learn/courses/30/lessons/67258)|보석 쇼핑|투포인터(슬라이딩 윈도우)|[PR](https://github.com/kkj0419/code_test/pull/6)| |
+|[150367](https://school.programmers.co.kr/learn/courses/30/lessons/150367)|표현 가능한 이진트리|dfs, 재귀|[PR](https://github.com/kkj0419/code_test/pull/45)|[문제 풀이](https://kikikiwiii10.tistory.com/139)|
+
 
 | | | | | | 
