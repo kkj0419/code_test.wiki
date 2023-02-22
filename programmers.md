@@ -12,6 +12,7 @@
 |[43164](https://school.programmers.co.kr/learn/courses/30/lessons/43164)|여행 경로|dfs, 백트래킹|[PR](https://github.com/kkj0419/code_test/pull/36)| |
 |[43236](https://school.programmers.co.kr/learn/courses/30/lessons/43236)|징검다리|**이분 탐색**|[PR](https://github.com/kkj0419/code_test/pull/33)|[문제 풀이](https://kikikiwiii10.tistory.com/134)|
 |[43238](https://school.programmers.co.kr/learn/courses/30/lessons/43238)|입국 심사|**이분 탐색**|[PR](https://github.com/kkj0419/code_test/pull/30)| |
+| [49189](https://school.programmers.co.kr/learn/courses/30/lessons/49189) |가장 먼 노드|bfs, 구현|[PR](https://github.com/kkj0419/code_test/pull/46)| |
 |[60057](https://school.programmers.co.kr/learn/courses/30/lessons/60057)|문자열 압축|구현, 문자열|[PR](https://github.com/kkj0419/code_test/pull/44)| | 
 |[60058](https://school.programmers.co.kr/learn/courses/30/lessons/60058)|괄호 변환| 문자열,stack | | |
 | [62048](https://github.com/kkj0419/code_test/blob/main/programmers/Prob_62048.java)|멀쩡한 사각형|수학 | | |
