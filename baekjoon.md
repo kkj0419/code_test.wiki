@@ -1,3 +1,4 @@
+`시간 초과된 문제`
 |문제 번호| 분류 |  PR  | 비고 |
 |:--:|:--:|--|--|
 |[1016](https://www.acmicpc.net/problem/1016)|수학|[PR](https://github.com/kkj0419/code_test/pull/7)| |
@@ -25,7 +26,7 @@
 |[14267](https://www.acmicpc.net/problem/14267)|트리|[PR](https://github.com/kkj0419/code_test/pull/4)| | 
 | [14503](https://github.com/kkj0419/code_test/blob/main/baekjoon/bj14503.java) |시뮬레이션, dfs| | |
 |[15686](https://www.acmicpc.net/problem/15686)|조합, 완전 탐색| [PR](https://github.com/kkj0419/code_test/pull/43)|[문제 해설](https://kikikiwiii10.tistory.com/138)|
-|[16118](https://www.acmicpc.net/problem/16118)|다익스트라| [PR](https://github.com/kkj0419/code_test/pull/42) | [문제 해설 - 시간 초과 관리하기](https://kikikiwiii10.tistory.com/137)|
+|[`16118`](https://www.acmicpc.net/problem/16118)|다익스트라| [PR](https://github.com/kkj0419/code_test/pull/42) | [문제 해설 - 시간 초과 관리하기](https://kikikiwiii10.tistory.com/137)|
 |[16235](https://www.acmicpc.net/problem/16235)|시뮬레이션|[PR](https://github.com/kkj0419/code_test/pull/28)|| 
 | [16954](https://github.com/kkj0419/code_test/blob/main/baekjoon/bj16954.java) |시뮬레이션| | |
 | | | | |
