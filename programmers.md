@@ -1,3 +1,4 @@
+`시간 초과된 문제`
 |문제번호|제목|분류|PR|비고|
 |:--:|:--:|:--:|--|--|
 |[1843](https://school.programmers.co.kr/learn/courses/30/lessons/1843)|_**사칙연산**_|DP|[PR](https://github.com/kkj0419/code_test/pull/27)| |
@@ -31,7 +32,7 @@
 | [92342](https://school.programmers.co.kr/learn/courses/30/lessons/92342.java) |**양궁대회**|dfs| | |
 | [118666](https://school.programmers.co.kr/learn/courses/30/lessons/118666.java) |성격 유형 검사하기| | | |
 | [118667](https://school.programmers.co.kr/learn/courses/30/lessons/118667.java) |두 큐 합 같게 만들기|queue| | |
-|[150365](https://school.programmers.co.kr/learn/courses/30/lessons/150365)|미로 탈출 명령어|bfs, priority queue|[PR](https://github.com/kkj0419/code_test/pull/47)|[문제 풀이](https://kikikiwiii10.tistory.com/140)|
+|[150365](https://school.programmers.co.kr/learn/courses/30/lessons/150365)|`미로 탈출 명령어`|bfs, priority queue|[PR](https://github.com/kkj0419/code_test/pull/47)|[문제 풀이](https://kikikiwiii10.tistory.com/140)|
 |[150367](https://school.programmers.co.kr/learn/courses/30/lessons/150367)|표현 가능한 이진트리|dfs, 재귀|[PR](https://github.com/kkj0419/code_test/pull/45)|[문제 풀이](https://kikikiwiii10.tistory.com/139)|
 
 
