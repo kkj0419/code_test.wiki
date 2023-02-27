@@ -29,4 +29,5 @@
 |[`16118`](https://www.acmicpc.net/problem/16118)|다익스트라| [PR](https://github.com/kkj0419/code_test/pull/42) | [문제 해설 - 시간 초과 관리하기](https://kikikiwiii10.tistory.com/137)|
 |[16235](https://www.acmicpc.net/problem/16235)|시뮬레이션|[PR](https://github.com/kkj0419/code_test/pull/28)|| 
 | [16954](https://github.com/kkj0419/code_test/blob/main/baekjoon/bj16954.java) |시뮬레이션| | |
+|[24337](https://www.acmicpc.net/problem/24337)|greedy|[PR](https://github.com/kkj0419/code_test/pull/48)| |
 | | | | |
