@@ -30,6 +30,7 @@
 | [92335](https://school.programmers.co.kr/learn/courses/30/lessons/92335.java) |k진수에서 소수 개수 구하기|수학| | |
 | [92341](https://school.programmers.co.kr/learn/courses/30/lessons/92341.java) |주차 요금 계산| | | |
 | [92342](https://school.programmers.co.kr/learn/courses/30/lessons/92342.java) |**양궁대회**|dfs| | |
+|[92343](https://school.programmers.co.kr/learn/courses/30/lessons/92343)|양과 늑대|dfs, 완전 탐색|[PR](https://github.com/kkj0419/code_test/pull/49)| |
 | [118666](https://school.programmers.co.kr/learn/courses/30/lessons/118666.java) |성격 유형 검사하기| | | |
 | [118667](https://school.programmers.co.kr/learn/courses/30/lessons/118667.java) |두 큐 합 같게 만들기|queue| | |
 |[150365](https://school.programmers.co.kr/learn/courses/30/lessons/150365)|`미로 탈출 명령어`|bfs, priority queue|[PR](https://github.com/kkj0419/code_test/pull/47)|[문제 풀이](https://kikikiwiii10.tistory.com/140)|
