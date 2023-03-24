@@ -28,7 +28,7 @@
 | [77485](https://school.programmers.co.kr/learn/courses/30/lessons/77485) |행렬 테두리 회전하기| 시뮬레이션?| | |
 |[77486](https://school.programmers.co.kr/learn/courses/30/lessons/77486)|다단계 칫솔 판매| |[PR](https://github.com/kkj0419/code_test/pull/5)| |
 | [81302](https://school.programmers.co.kr/learn/courses/30/lessons/81302) |거리두기 확인하기|bfs| | |
-|[81303](https://school.programmers.co.kr/learn/courses/30/lessons/81303)|표 편집|구현|[PR](https://github.com/kkj0419/code_test/pull/54)| |
+|[81303](https://school.programmers.co.kr/learn/courses/30/lessons/81303)|표 편집|구현|[PR](https://github.com/kkj0419/code_test/pull/54)|[참고 자료](https://blog.encrypted.gg/1001)|
 |[86052](https://school.programmers.co.kr/learn/courses/30/lessons/86052)|빛의 경로 사이클|시뮬레이션 |[PR](https://github.com/kkj0419/code_test/pull/3)| |
 | [92335](https://school.programmers.co.kr/learn/courses/30/lessons/92335.java) |k진수에서 소수 개수 구하기|수학| | |
 | [92341](https://school.programmers.co.kr/learn/courses/30/lessons/92341.java) |주차 요금 계산| | | |
