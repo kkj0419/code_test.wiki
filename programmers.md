@@ -17,6 +17,7 @@
 | [49189](https://school.programmers.co.kr/learn/courses/30/lessons/49189) |가장 먼 노드|bfs, 구현|[PR](https://github.com/kkj0419/code_test/pull/46)| |
 |[60057](https://school.programmers.co.kr/learn/courses/30/lessons/60057)|문자열 압축|구현, 문자열|[PR](https://github.com/kkj0419/code_test/pull/44)| | 
 |[60058](https://school.programmers.co.kr/learn/courses/30/lessons/60058)|괄호 변환| 문자열,stack | | |
+| [60059](https://school.programmers.co.kr/learn/courses/30/lessons/60059)|자물쇠와 열쇠|구현, 완전 탐색, 배열|[PR](https://github.com/kkj0419/code_test/pull/55)| |
 | [62048](https://github.com/kkj0419/code_test/blob/main/programmers/Prob_62048.java)|멀쩡한 사각형|수학 | | |
 |[64062](https://school.programmers.co.kr/learn/courses/30/lessons/64062)|**징검다리 건너기**|priority queue, 이분 탐색, 슬라이딩 윈도우|[PR](https://github.com/kkj0419/code_test/pull/15)|이분 탐색으로 풀이하는 게 이상적|
 |[64063](https://school.programmers.co.kr/learn/courses/30/lessons/64063)|호텔 방 배정|구현, 해시|[PR](https://github.com/kkj0419/code_test/pull/51)| |
