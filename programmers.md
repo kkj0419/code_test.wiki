@@ -6,7 +6,7 @@
 |[12927](https://school.programmers.co.kr/learn/courses/30/lessons/12927)|야근 지수|greedy|[PR](https://github.com/kkj0419/code_test/pull/8)| |
 |[12938](https://school.programmers.co.kr/learn/courses/30/lessons/12938)|최고의 집합|greedy|[PR](https://github.com/kkj0419/code_test/pull/20)| |
 |[12971](https://school.programmers.co.kr/learn/courses/30/lessons/12971)|**스티커 모으기(2)**|DP|[PR](https://github.com/kkj0419/code_test/pull/22)| |
-|[12979](https://school.programmers.co.kr/learn/courses/30/lessons/12979)|기지국 설치|greedy, 완전 탐색|[PR](https://github.com/kkj0419/code_test/pull/12)|[Math.ceil(double) 사용 시 시간초과](https://kkhi0419.notion.site/Math-ceil-double-faa30b0b92f94345a4478d8f0339e833)|
+|[12979](https://school.programmers.co.kr/learn/courses/30/lessons/12979)|`기지국 설치`|greedy, 완전 탐색|[PR](https://github.com/kkj0419/code_test/pull/12)|[Math.ceil(double) 사용 시 시간초과](https://kkhi0419.notion.site/Math-ceil-double-faa30b0b92f94345a4478d8f0339e833)|
 |[12987](https://school.programmers.co.kr/learn/courses/30/lessons/12987)|숫자 게임|greedy|[PR](https://github.com/kkj0419/code_test/pull/10)| |
 |[42861](https://school.programmers.co.kr/learn/courses/30/lessons/42861)|섬 연결하기|greedy, 최소 신장 트리|[PR](https://github.com/kkj0419/code_test/pull/16)| |
 |[42897](https://school.programmers.co.kr/learn/courses/30/lessons/42897)|도둑질|dp|[PR](https://github.com/kkj0419/code_test/pull/25)| |
@@ -37,6 +37,7 @@
 |[92343](https://school.programmers.co.kr/learn/courses/30/lessons/92343)|양과 늑대|dfs, 완전 탐색|[PR](https://github.com/kkj0419/code_test/pull/49)|[문제 풀이](https://kikikiwiii10.tistory.com/141)|
 | [118666](https://school.programmers.co.kr/learn/courses/30/lessons/118666.java) |성격 유형 검사하기| | | |
 | [118667](https://school.programmers.co.kr/learn/courses/30/lessons/118667.java) |두 큐 합 같게 만들기|queue| | |
+| [118669](https://school.programmers.co.kr/learn/courses/30/lessons/118669) |`등산코스 정하기`|priority queue, 다익스트라|[PR](https://github.com/kkj0419/code_test/pull/58)||
 |[150365](https://school.programmers.co.kr/learn/courses/30/lessons/150365)|`미로 탈출 명령어`|bfs, priority queue|[PR](https://github.com/kkj0419/code_test/pull/47)|[문제 풀이](https://kikikiwiii10.tistory.com/140)|
 |[150367](https://school.programmers.co.kr/learn/courses/30/lessons/150367)|표현 가능한 이진트리|dfs, 재귀|[PR](https://github.com/kkj0419/code_test/pull/45)|[문제 풀이](https://kikikiwiii10.tistory.com/139)|
 
