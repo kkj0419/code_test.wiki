@@ -9,7 +9,7 @@
 |[12979](https://school.programmers.co.kr/learn/courses/30/lessons/12979)|`기지국 설치`|greedy, 완전 탐색|[PR](https://github.com/kkj0419/code_test/pull/12)|[Math.ceil(double) 사용 시 시간초과](https://kkhi0419.notion.site/Math-ceil-double-faa30b0b92f94345a4478d8f0339e833)|
 |[12987](https://school.programmers.co.kr/learn/courses/30/lessons/12987)|숫자 게임|greedy|[PR](https://github.com/kkj0419/code_test/pull/10)| |
 |[42861](https://school.programmers.co.kr/learn/courses/30/lessons/42861)|섬 연결하기|greedy, 최소 신장 트리|[PR](https://github.com/kkj0419/code_test/pull/16)| |
-|[42891](https://school.programmers.co.kr/learn/courses/30/lessons/42891)|`무지의 먹방 라이브`|구현, priority queue |[PR](https://github.com/kkj0419/code_test/pull/59)| |
+|[42891](https://school.programmers.co.kr/learn/courses/30/lessons/42891)|`무지의 먹방 라이브`|구현, priority queue |[PR](https://github.com/kkj0419/code_test/pull/59)|[문제 풀이](https://kikikiwiii10.tistory.com/143)|
 |[42897](https://school.programmers.co.kr/learn/courses/30/lessons/42897)|도둑질|dp|[PR](https://github.com/kkj0419/code_test/pull/25)| |
 |[43163](https://school.programmers.co.kr/learn/courses/30/lessons/43163)|단어 변환|bfs, 최단 거리 알고리즘 |[PR](https://github.com/kkj0419/code_test/pull/18)| |
 |[43164](https://school.programmers.co.kr/learn/courses/30/lessons/43164)|여행 경로|dfs, 백트래킹|[PR](https://github.com/kkj0419/code_test/pull/36)| |
