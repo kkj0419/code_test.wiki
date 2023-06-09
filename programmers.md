@@ -25,6 +25,7 @@
 |[64064](https://school.programmers.co.kr/learn/courses/30/lessons/64064)|불량 사용자|완전 탐색, dfs|[PR](https://github.com/kkj0419/code_test/pull/14)| |
 |[67258](https://school.programmers.co.kr/learn/courses/30/lessons/67258)|보석 쇼핑|투포인터(슬라이딩 윈도우)|[PR](https://github.com/kkj0419/code_test/pull/6)| |
 |[67259](https://school.programmers.co.kr/learn/courses/30/lessons/67259)|경주로 건설|최단 거리, bfs|[PR](https://github.com/kkj0419/code_test/pull/40)|[문제 풀이](https://kikikiwiii10.tistory.com/136)|
+| [68646](https://school.programmers.co.kr/learn/courses/30/lessons/68646)|풍선 터트리기|dp | [PR](https://github.com/kkj0419/code_test/pull/63)| |
 | [72413](https://school.programmers.co.kr/learn/courses/30/lessons/72413)|**합승 택시 요금**|최단거리 알고리즘, 플로이드-와샬 | | |
 | [76503](https://school.programmers.co.kr/learn/courses/30/lessons/76503) |모두 0으로 만들기| 트리, 위상 정렬| | |
 | [77485](https://school.programmers.co.kr/learn/courses/30/lessons/77485) |행렬 테두리 회전하기| 시뮬레이션?| | |
