@@ -41,7 +41,7 @@
 |[92344](https://school.programmers.co.kr/learn/courses/30/lessons/92344)|파괴되지 않은 건물|누적 합|[PR](https://github.com/kkj0419/code_test/pull/61)|[문제 풀이](https://kikikiwiii10.tistory.com/145) |
 | [118666](https://school.programmers.co.kr/learn/courses/30/lessons/118666.java) |성격 유형 검사하기| | | |
 | [118667](https://school.programmers.co.kr/learn/courses/30/lessons/118667.java) |두 큐 합 같게 만들기|queue| | |
-| [118669](https://school.programmers.co.kr/learn/courses/30/lessons/118669) |`등산코스 정하기`|priority queue, 다익스트라|[PR](https://github.com/kkj0419/code_test/pull/58)||
+| [118669](https://school.programmers.co.kr/learn/courses/30/lessons/118669) |`등산코스 정하기`|priority queue, 다익스트라|[PR](https://github.com/kkj0419/code_test/pull/58)|[문제 풀이](https://kikikiwiii10.tistory.com/142)|
 | [132266](https://school.programmers.co.kr/learn/courses/30/lessons/132266)|부대 복귀|bfs, 다익스트라 | [PR](https://github.com/kkj0419/code_test/pull/65)| |
 |[150365](https://school.programmers.co.kr/learn/courses/30/lessons/150365)|`미로 탈출 명령어`|bfs, priority queue|[PR](https://github.com/kkj0419/code_test/pull/47)|[문제 풀이](https://kikikiwiii10.tistory.com/140)|
 |[150367](https://school.programmers.co.kr/learn/courses/30/lessons/150367)|표현 가능한 이진트리|dfs, 재귀|[PR](https://github.com/kkj0419/code_test/pull/45)|[문제 풀이](https://kikikiwiii10.tistory.com/139)|
